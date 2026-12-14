@@ -12,12 +12,17 @@
     "core": {
       "billy-bat": 3,
       "post-credit": 2,
-      "tra-due-vignette": 1
+      "tra-due-vignette": 1,
+      "billy-bat-02": 3,
+      "billy-bat-08": 2
     },
     "mentions": {
       "billy-bat": "sezione-3",
       "post-credit": "sezione-2",
-      "tra-due-vignette": "sezione-1"
+      "tra-due-vignette": "sezione-1",
+      "billy-bat-02": "sezione-6",
+      "billy-bat-08": "sezione-2",
+      "billy-bat-finale": "sezione-7"
     },
     "related": []
   },
@@ -36,7 +41,9 @@
     "mentions": {
       "it": "sezione-2",
       "welles": "sezione-2",
-      "post-credit": "sezione-2"
+      "post-credit": "sezione-2",
+      "billy-bat-02": "sezione-1",
+      "billy-bat-09": "sezione-3"
     },
     "related": []
   },
@@ -52,14 +59,24 @@
     ],
     "core": {
       "billy-bat": 2,
-      "welles": 4
+      "welles": 4,
+      "billy-bat-01": 1,
+      "billy-bat-03": 6,
+      "billy-bat-11": 2
     },
     "mentions": {
       "andor": "sezione-2",
       "billy-bat": "sezione-2",
-      "welles": "sezione-4"
+      "welles": "sezione-4",
+      "billy-bat-01": "sezione-1",
+      "billy-bat-03": "sezione-6",
+      "billy-bat-04": "sezione-4",
+      "billy-bat-07": "sezione-2"
     },
-    "related": []
+    "related": [
+      "billy-bat-05",
+      "billy-bat-11"
+    ]
   },
   {
     "id": "identita",
@@ -69,8 +86,19 @@
       "identità",
       "immagine di sé"
     ],
-    "core": {},
-    "mentions": {},
+    "core": {
+      "billy-bat-03": 3,
+      "billy-bat-06": 7,
+      "billy-bat-07": 1
+    },
+    "mentions": {
+      "billy-bat-02": "sezione-2",
+      "billy-bat-03": "sezione-2",
+      "billy-bat-06": "sezione-5",
+      "billy-bat-07": "sezione-1",
+      "billy-bat-09": "sezione-2",
+      "billy-bat-10": "sezione-1"
+    },
     "related": []
   },
   {
@@ -84,7 +112,9 @@
       "riconosciuti"
     ],
     "core": {
-      "post-credit": 3
+      "post-credit": 3,
+      "billy-bat-07": 5,
+      "billy-bat-09": 4
     },
     "mentions": {
       "perfect-days": "sezione-1",
@@ -93,7 +123,19 @@
       "it": "sezione-2",
       "welles": "sezione-2",
       "post-credit": "sezione-1",
-      "tra-due-vignette": "sezione-2"
+      "tra-due-vignette": "sezione-2",
+      "billy-bat-01": "sezione-1",
+      "billy-bat-02": "sezione-3",
+      "billy-bat-03": "sezione-1",
+      "billy-bat-04": "sezione-1",
+      "billy-bat-05": "sezione-1",
+      "billy-bat-06": "sezione-2",
+      "billy-bat-07": "sezione-4",
+      "billy-bat-08": "sezione-4",
+      "billy-bat-09": "sezione-2",
+      "billy-bat-10": "sezione-1",
+      "billy-bat-11": "sezione-1",
+      "billy-bat-finale": "sezione-1"
     },
     "related": []
   },
@@ -123,10 +165,15 @@
       "horror"
     ],
     "core": {
-      "it": 2
+      "it": 2,
+      "billy-bat-01": 5
     },
     "mentions": {
-      "it": "sezione-1"
+      "it": "sezione-1",
+      "billy-bat-01": "sezione-5",
+      "billy-bat-06": "sezione-3",
+      "billy-bat-07": "sezione-5",
+      "billy-bat-10": "sezione-5"
     },
     "related": []
   },
@@ -139,13 +186,26 @@
       "immaginare"
     ],
     "core": {
-      "tra-due-vignette": 4
+      "tra-due-vignette": 4,
+      "billy-bat-04": 1,
+      "billy-bat-10": 3
     },
     "mentions": {
       "andor": "sezione-2",
       "it": "sezione-1",
       "welles": "sezione-2",
-      "tra-due-vignette": "sezione-3"
+      "tra-due-vignette": "sezione-3",
+      "billy-bat-01": "sezione-2",
+      "billy-bat-02": "sezione-1",
+      "billy-bat-03": "sezione-6",
+      "billy-bat-04": "sezione-1",
+      "billy-bat-05": "sezione-3",
+      "billy-bat-06": "sezione-1",
+      "billy-bat-07": "sezione-7",
+      "billy-bat-08": "sezione-2",
+      "billy-bat-09": "sezione-5",
+      "billy-bat-11": "sezione-3",
+      "billy-bat-finale": "sezione-6"
     },
     "related": []
   },
@@ -164,7 +224,15 @@
     "mentions": {
       "it": "sezione-1",
       "welles": "sezione-2",
-      "tra-due-vignette": "sezione-2"
+      "tra-due-vignette": "sezione-2",
+      "billy-bat-01": "sezione-4",
+      "billy-bat-02": "sezione-2",
+      "billy-bat-03": "sezione-3",
+      "billy-bat-04": "sezione-4",
+      "billy-bat-06": "sezione-2",
+      "billy-bat-07": "sezione-1",
+      "billy-bat-08": "sezione-3",
+      "billy-bat-09": "sezione-5"
     },
     "related": []
   },
@@ -182,7 +250,9 @@
       "perfect-days": 1
     },
     "mentions": {
-      "perfect-days": "sezione-1"
+      "perfect-days": "sezione-1",
+      "billy-bat-02": "sezione-3",
+      "billy-bat-05": "sezione-4"
     },
     "related": []
   },
@@ -194,13 +264,23 @@
       "libertà"
     ],
     "core": {
-      "tra-due-vignette": 4
+      "tra-due-vignette": 4,
+      "billy-bat-08": 3,
+      "billy-bat-11": 4,
+      "billy-bat-finale": 5
     },
     "mentions": {
-      "tra-due-vignette": "sezione-4"
+      "tra-due-vignette": "sezione-4",
+      "billy-bat-03": "sezione-3",
+      "billy-bat-06": "sezione-2",
+      "billy-bat-07": "sezione-4",
+      "billy-bat-08": "sezione-2",
+      "billy-bat-11": "sezione-4"
     },
     "related": [
-      "billy-bat"
+      "billy-bat",
+      "billy-bat-09",
+      "billy-bat-finale"
     ]
   },
   {
@@ -229,10 +309,15 @@
       "titoli di coda"
     ],
     "core": {
-      "post-credit": 2
+      "post-credit": 2,
+      "billy-bat-05": 3
     },
     "mentions": {
-      "post-credit": "sezione-1"
+      "post-credit": "sezione-1",
+      "billy-bat-03": "sezione-4",
+      "billy-bat-05": "sezione-2",
+      "billy-bat-10": "sezione-5",
+      "billy-bat-11": "sezione-3"
     },
     "related": []
   },
@@ -248,7 +333,11 @@
       "tra-due-vignette": 2
     },
     "mentions": {
-      "tra-due-vignette": "sezione-2"
+      "tra-due-vignette": "sezione-2",
+      "billy-bat-02": "sezione-2",
+      "billy-bat-04": "sezione-2",
+      "billy-bat-10": "sezione-5",
+      "billy-bat-11": "sezione-3"
     },
     "related": []
   }
