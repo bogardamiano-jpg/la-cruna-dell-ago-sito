@@ -87,11 +87,13 @@
       "immagine di sé"
     ],
     "core": {
+      "evangelion": 2,
       "billy-bat-03": 3,
       "billy-bat-06": 7,
       "billy-bat-07": 1
     },
     "mentions": {
+      "evangelion": "sezione-1",
       "billy-bat-02": "sezione-2",
       "billy-bat-03": "sezione-2",
       "billy-bat-06": "sezione-5",
@@ -112,6 +114,7 @@
       "riconosciuti"
     ],
     "core": {
+      "evangelion": 2,
       "post-credit": 3,
       "billy-bat-07": 5,
       "billy-bat-09": 4
@@ -119,6 +122,7 @@
     "mentions": {
       "perfect-days": "sezione-1",
       "andor": "sezione-1",
+      "evangelion": "sezione-1",
       "billy-bat": "sezione-3",
       "it": "sezione-2",
       "welles": "sezione-2",
@@ -192,6 +196,7 @@
     },
     "mentions": {
       "andor": "sezione-2",
+      "evangelion": "",
       "it": "sezione-1",
       "welles": "sezione-2",
       "tra-due-vignette": "sezione-3",
@@ -270,6 +275,7 @@
       "billy-bat-finale": 5
     },
     "mentions": {
+      "evangelion": "sezione-3",
       "tra-due-vignette": "sezione-4",
       "billy-bat-03": "sezione-3",
       "billy-bat-06": "sezione-2",

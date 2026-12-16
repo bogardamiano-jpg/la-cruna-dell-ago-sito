@@ -60,6 +60,36 @@
     "format": "recensione"
   },
   {
+    "slug": "evangelion",
+    "title": "Neon Genesis Evangelion",
+    "subtitle": "Essere all'altezza del personaggio",
+    "category": "film",
+    "kind": "Animazione",
+    "author": "Hideaki Anno",
+    "year": "1995–1996",
+    "tags": [
+      "identità",
+      "riconoscimento",
+      "anime",
+      "mecha"
+    ],
+    "description": "La fragilità dei personaggi, la spettacolarità delle macchine e il linguaggio dell'animazione nella serie di Hideaki Anno.",
+    "spoiler": false,
+    "url": "evangelion.html",
+    "category_label": "Visioni",
+    "review": true,
+    "order": 3,
+    "lead": "Hideaki Anno · Giappone · 1995–1996 · Serie animata, 26 episodi",
+    "layout": "standard",
+    "temi_centrali": {
+      "identita": 2,
+      "riconoscimento": 2
+    },
+    "illustration": "evangelion.html",
+    "version": 4,
+    "format": "recensione"
+  },
+  {
     "slug": "billy-bat",
     "title": "Billy Bat",
     "subtitle": "Le storie che raccontano il mondo",
